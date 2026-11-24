@@ -18,7 +18,7 @@ topic_v2:
 source-git-commit: b381d126dfdf1a6377f93c4f24905492de0bdb73
 workflow-type: tm+mt
 source-wordcount: '4152'
-ht-degree: 15%
+ht-degree: 16%
 ---
 # Sourceとオーディエンスの管理
 
@@ -129,7 +129,7 @@ Experience Platform データ接続に対して設定した設定は、その接
 >[!CONTEXTUALHELP]
 >id="rtcdp_collaboration_import_audience_mapping_target_fields"
 >title="ターゲットフィールド"
->abstract="ターゲットフィールドは、マッピングされたソースデータがCollaborationでどのように使用されるかを識別します。 アカウントレベルの照合キーは、デフォルトで使用できます。 ID解決に使用される「名前」フィールドと「住所」フィールドは、データ接続の設定中に使用でき、アカウントレベルの有効化は必要ありません。"
+>abstract="ターゲットフィールドは、マッピングされたソースデータが Collaboration でどのように使用されるかを識別します。 アカウントレベルの一致キーは、デフォルトで使用できます。 ID 解決に使用される「名前」フィールドと「郵送先住所」フィールドは、データ接続の設定中に使用でき、アカウントレベルのイネーブルメントは必要ありません。"
 
 >[!CONTEXTUALHELP]
 >id="rtcdp_collaboration_import_audience_mapping_apply_transformation"
