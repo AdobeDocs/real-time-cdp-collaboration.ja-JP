@@ -32,13 +32,13 @@ ht-degree: 1%
 
 仮想オーディエンスアクセスは、接続に適用されます。 プロジェクト内での共有は個別のワークフローであり、仮想オーディエンスが受信者インベントリに追加されることはありません。
 
-既存のコラボレーションプロジェクトを通じてオーディエンスをアクティブ化するには、[ プロジェクト内のオーディエンスの送信とアクティブ化](/help/guide/collaborate/activate.md)を参照してください。
+既存のコラボレーションプロジェクトを通じてオーディエンスをアクティブ化するには、[&#x200B; プロジェクト内のオーディエンスの送信とアクティブ化](/help/guide/collaborate/activate.md)を参照してください。
 
 ## 前提条件 {#prerequisites}
 
 仮想オーディエンスアクセスを許可または使用する前に、次の要件を満たしていることを確認してください。
 
-* バーチャルオーディエンス付与の場合は、共同作業者](/help/guide/connect/establishing-connections.md)とアクティブな[接続を確立します。
+* バーチャルオーディエンス付与の場合は、共同作業者[&#128279;](/help/guide/connect/establishing-connections.md)とアクティブな接続を確立します。
 * オーディエンスを提供する場合は、そのオーディエンスが共有可能であることを確認します。
 * 使用可能なアクションを確認するには、共有されたオーディエンスに対する権限の付与を確認します。
 
@@ -63,7 +63,7 @@ ht-degree: 1%
 
 オプションにはパートナー名が含まれます。 この例では、「**[!UICONTROL FrameSix Media]**」を選択します。
 
-![ 「Audience access」タブに「To FrameSix Media selected」と「Grant access」オプションが表示されます。](../../assets/setup/virtual-audience-access/grant-access.png)
+![&#x200B; 「Audience access」タブに「To FrameSix Media selected」と「Grant access」オプションが表示されます。](../../assets/setup/virtual-audience-access/grant-access.png)
 
 次に、**[!UICONTROL アクセス権を付与]**&#x200B;を選択して、**[!UICONTROL オーディエンスを共有]** ダイアログを開きます。
 
@@ -71,21 +71,21 @@ ht-degree: 1%
 
 選択したオーディエンスがダイアログに表示されます。 オーディエンスの所有権と管理は保持されます。
 
-![ オーディエンスを共有ダイアログでオーディエンスを選択または参照します。](../../assets/setup/virtual-audience-access/share-audiences-selection.png)
+![&#x200B; オーディエンスを共有ダイアログでオーディエンスを選択または参照します。](../../assets/setup/virtual-audience-access/share-audiences-selection.png)
 
 次に、**[!UICONTROL 権限]**&#x200B;に表示されている権限を確認します。 ダイレクトアクティベーション権限により、パートナーは仮想オーディエンスを独自の宛先にアクティベートできます。 **[!UICONTROL 新しいオーディエンスを作成]**&#x200B;すると、パートナーは仮想オーディエンスを使用して新しいオーディエンスを作成できます。 両方の権限が選択されており、編集できません。
 
-![ オーディエンスの共有ダイアログで権限を確認します。](../../assets/setup/virtual-audience-access/share-audiences-permission.png)
+![&#x200B; オーディエンスの共有ダイアログで権限を確認します。](../../assets/setup/virtual-audience-access/share-audiences-permission.png)
 
 次に、**[!UICONTROL アクセス期間]**&#x200B;の&#x200B;**[!UICONTROL 期間]**&#x200B;からオプションを選択して、パートナーがアクセスできる期間を設定します。 有効期限なしでアクセスする場合は&#x200B;**[!UICONTROL Always]**&#x200B;を選択するか、時間制限付きアクセスの日付を指定します。
 
-![ オーディエンスを共有ダイアログに、選択したオーディエンス、選択した権限、期間が常に設定されていることが表示されます。](../../assets/setup/virtual-audience-access/share-audiences-duration.png)
+![&#x200B; オーディエンスを共有ダイアログに、選択したオーディエンス、選択した権限、期間が常に設定されていることが表示されます。](../../assets/setup/virtual-audience-access/share-audiences-duration.png)
 
 最後に、選択したオーディエンス、権限、アクセス期間を確認し、**[!UICONTROL アクセス権を付与]**&#x200B;を選択します。
 
 「**[!UICONTROL オーディエンスアクセス]**」タブには、共有オーディエンスのステータス、ID数、アクセス期間、権限、説明が表示されます。
 
-![ オーディエンスアクセス タブには、アクティブなステータス、常にアクセス、および権限を持つ2つの共有オーディエンスが一覧表示されます。](../../assets/setup/virtual-audience-access/shared-audiences.png)
+![&#x200B; オーディエンスアクセス タブには、アクティブなステータス、常にアクセス、および権限を持つ2つの共有オーディエンスが一覧表示されます。](../../assets/setup/virtual-audience-access/shared-audiences.png)
 
 共有オーディエンスは、仮想参照として受信者インベントリにも表示されます。 所有権を保持します。 付与でアクティベーションが許可されている場合、受信者は個別にオーディエンスをアクティベートできます。
 
@@ -103,7 +103,7 @@ ht-degree: 1%
 
 最後に、共有オーディエンスとそのアクセスの詳細を確認します。
 
-![ 「Audience access」タブには、FrameSix Mediaが共有しているオーディエンスが表示されます。 テーブルには、ステータス、アクセス時間、および権限が一覧表示されます。](/help/assets/setup/virtual-audience-access/virtual-audience-access-shared-with-me.png)
+![&#x200B; 「Audience access」タブには、FrameSix Mediaが共有しているオーディエンスが表示されます。 テーブルには、ステータス、アクセス時間、および権限が一覧表示されます。](/help/assets/setup/virtual-audience-access/virtual-audience-access-shared-with-me.png)
 
 ### オーディエンスを作成 {#build-audiences}
 
@@ -125,7 +125,7 @@ ht-degree: 1%
 
 対象オーディエンスを宛先に送信するには、**[!UICONTROL アクティブ化]** ページを使用します。 プロジェクトは必要ありません。
 
-詳しくは、「[ オーディエンスを直接アクティベート （Beta） ](/help/guide/destinations/direct-audience-activation.md)」を参照してください。
+詳しくは、「[&#x200B; オーディエンスを直接アクティベート （Beta） &#x200B;](/help/guide/destinations/direct-audience-activation.md)」を参照してください。
 
 オーディエンスが要件を満たさない場合、オーディエンスを選択して直接アクティベーションすることはできません。 Collaborationは、スケジュールされたアクティベーションの実行ごとに再度実施要件を確認します。
 
@@ -154,7 +154,7 @@ Collaborationでは、時間単位で期限切れの助成金を確認します�
 
 仮想アクセスをすぐに削除するには、アクティブな付与または期限切れの付与を取り消します。
 
-![ アクセス権を取り消しダイアログは、パートナーが共有オーディエンスへのアクセス権を失うことを警告します。 「アクセスを取り消す」オプションが強調表示されます。](/help/assets/setup/virtual-audience-access/revoke-virtual-access.png)
+![&#x200B; アクセス権を取り消しダイアログは、パートナーが共有オーディエンスへのアクセス権を失うことを警告します。 「アクセスを取り消す」オプションが強調表示されます。](/help/assets/setup/virtual-audience-access/revoke-virtual-access.png)
 
 ## 次の手順 {#next-steps}
 
