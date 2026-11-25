@@ -2,10 +2,10 @@
 user-guide-title: Real-Time CDP Collaboration
 breadcrumb-title: Real-Time CDP Collaboration
 user-guide-description: Adobe Real-Time CDP Collaboration は、広告主とパブリッシャーの間でシームレスで安全なデータ共有と共同作業を可能にし、リアルタイムなオーディエンスインサイトとパーソナライズされたマーケティング戦略を推進します。
-source-git-commit: 7d357938bfa89b8ce9a8633c6d09589c0c5762e5
+source-git-commit: 5ad6bc22bc2070de9adc9ce6256113aaeeac8fce
 workflow-type: tm+mt
-source-wordcount: '275'
-ht-degree: 31%
+source-wordcount: '283'
+ht-degree: 32%
 ---
 
 # Real-Time CDP Collaboration {#using}
@@ -33,6 +33,7 @@ ht-degree: 31%
     * [オーディエンスソーシング用にSnowflakeを設定する](./setup/configure-snowflake-audience-sourcing.md)
     * [オーディエンスソーシング用Databricks Delta Shareの設定](./setup/configure-databricks-audience-sourcing.md)
     * [オーディエンスソーシング用にAdobe Audience Managerを設定する](./setup/configure-aam-audience-sourcing.md)
+  * {hide-from-toc}[&#x200B; オーディエンスへのアクセスと付与](./setup/virtual-audience-access.md)
   * [データ接続を管理](./setup/manage-data-connection.md)
   * [ID解決の設定と管理](./setup/identity-resolution.md)
   * [クレジット消費アクティビティの追跡](/help/guide/setup/my-activity.md)
@@ -72,6 +73,7 @@ ht-degree: 31%
   * [クラウドストレージの宛先の設定と管理](./destinations/manage-destinations.md)
   * [クラウドストレージの宛先の要件](./destinations/cloud-storage-destination-requirements.md)
   * [Adobe Experience Platformを宛先として設定](./destinations/experience-platform.md)
+  * {hide-from-toc}[&#x200B; オーディエンスを直接アクティブ化（1P） &#x200B;](./destinations/direct-audience-activation.md)
 * 権限 {#permissions}
   * [概要](/help/guide/permissions/overview.md)
   * [ユーザーアクセスの管理](./permissions/manage-user-access.md)
