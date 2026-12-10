@@ -2,9 +2,9 @@
 user-guide-title: Real-Time CDP Collaboration
 breadcrumb-title: Real-Time CDP Collaboration
 user-guide-description: Adobe Real-Time CDP Collaboration は、広告主とパブリッシャーの間でシームレスで安全なデータ共有と共同作業を可能にし、リアルタイムなオーディエンスインサイトとパーソナライズされたマーケティング戦略を推進します。
-source-git-commit: 5ad6bc22bc2070de9adc9ce6256113aaeeac8fce
+source-git-commit: 7868742d243ee31b58eb27020881159c94e96661
 workflow-type: tm+mt
-source-wordcount: '283'
+source-wordcount: '289'
 ht-degree: 32%
 ---
 
@@ -78,6 +78,7 @@ ht-degree: 32%
   * [概要](/help/guide/permissions/overview.md)
   * [ユーザーアクセスの管理](./permissions/manage-user-access.md)
   * [役割の管理](./permissions/manage-roles.md)
+  * {hide-from-toc}[&#x200B; アカウントベースの役割アクセスの設定](./permissions/account-based-role-access.md)
 * リファレンス {#reference}
   * [よくある質問とトラブルシューティングのヒント](./faqs/common-questions.md)
   * {hide-from-toc}[用語集](./glossary.md)
