@@ -23,23 +23,23 @@ ht-degree: 1%
 
 組織が子アカウントの作成にアクセスできることを確認します。 この機能は、選択した組織でのみ使用できます。
 
-Collaborationでアカウント設定ワークフローを開くことができることを確認してください。 一般的なアクセス ガイダンスについては、[ アクセス制御の概要](/help/guide/permissions/overview.md)を参照してください。
+Collaborationでアカウント設定ワークフローを開くことができることを確認してください。 一般的なアクセス ガイダンスについては、[&#x200B; アクセス制御の概要](/help/guide/permissions/overview.md)を参照してください。
 
 親として使用する組織内の既存のCollaboration アカウントを特定します。 [既知の制限](#known-limitations)に従って、任意の共同作業者タイプを選択できます。
 
 ## 子アカウントの作成 {#create-a-child-account}
 
-[ アカウント設定ワークフロー](/help/guide/setup/onboard-account.md#set-up-account)を開きます。 **[!UICONTROL 詳細]**&#x200B;で、**[!UICONTROL アカウント名]**&#x200B;を入力し、**[!UICONTROL 役割]**&#x200B;と&#x200B;**[!UICONTROL 業界]**&#x200B;を選択します。
+[&#x200B; アカウント設定ワークフロー](/help/guide/setup/onboard-account.md#set-up-account)を開きます。 **[!UICONTROL 詳細]**&#x200B;で、**[!UICONTROL アカウント名]**&#x200B;を入力し、**[!UICONTROL 役割]**&#x200B;と&#x200B;**[!UICONTROL 業界]**&#x200B;を選択します。
 
 次に、**[!UICONTROL 親アカウント]**&#x200B;から特定したアカウントを選択します。
 
-![ アカウントの設定の詳細ステップでは、親アカウントフィールドで選択された既存のアカウントが表示されます。](../../assets/setup/create-child-account/select-parent-account.png)
+![&#x200B; アカウントの設定の詳細ステップでは、親アカウントフィールドで選択された既存のアカウントが表示されます。](../../assets/setup/create-child-account/select-parent-account.png)
 
 一致キーを設定する必要はありません。 親を選択すると、**[!UICONTROL 一致キー]**&#x200B;の手順が消えます。 子アカウントを作成すると、子は一致するキーとユースケースを親から継承します。
 
 残りの必要なアカウントの詳細を入力し、**[!UICONTROL 完了]**&#x200B;を選択します。 確認ダイアログは、子アカウントが正常に作成されたことを確認します。
 
-![ マイアカウントタブには、新しい子アカウントプロファイルとアカウントが正常に作成された通知が表示されます。](../../assets/setup/create-child-account/child-account-created.png)
+![&#x200B; マイアカウントタブには、新しい子アカウントプロファイルとアカウントが正常に作成された通知が表示されます。](../../assets/setup/create-child-account/child-account-created.png)
 
 ## 親接続を検索 {#find-the-account-connection}
 
